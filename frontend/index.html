@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Clínica Odontológica</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .formulario { margin-bottom: 20px; padding: 10px; border: 1px solid #ccc; }
+        input { padding: 5px; margin: 5px; }
+        button { padding: 5px 10px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>Sistema da Clínica</h1>
+    
+    <div class="formulario">
+        <h3>Novo Paciente</h3>
+        <input type="text" id="nome" placeholder="Nome do Paciente">
+        <input type="text" id="cpf" placeholder="CPF">
+        <input type="text" id="telefone" placeholder="Telefone">
+        <button onclick="cadastrarPaciente()">Salvar</button>
+    </div>
+
+    <h3>Lista de Pacientes</h3>
+    <ul id="lista"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>
